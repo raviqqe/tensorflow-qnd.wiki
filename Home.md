@@ -9,3 +9,4 @@ Welcome to the tensorflow-qnd wiki!
 - Don't shuffle batches in evaluation mode in MNIST eample.
 - Give more examples.
 - Documentation by docstrings
+- Provide helps of all flags
