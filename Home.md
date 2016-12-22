@@ -10,3 +10,4 @@ Welcome to the tensorflow-qnd wiki!
 - Give more examples.
 - Documentation by docstrings
 - Provide helps of all flags
+- FlagAdder, DataUse.values?
