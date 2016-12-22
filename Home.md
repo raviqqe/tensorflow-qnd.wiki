@@ -7,3 +7,5 @@ Welcome to the tensorflow-qnd wiki!
 - Accept model_fn() which returns ModelFnOps.
 - Don't shuffle filenames in evaluation mode.
 - Don't shuffle batches in evaluation mode in MNIST eample.
+- Give more examples.
+- Documentation by docstrings
