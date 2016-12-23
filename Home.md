@@ -8,3 +8,4 @@ Welcome to the tensorflow-qnd wiki!
 - Accept `model_fn()` which returns ModelFnOps.
 - Give more examples.
 - Documentation by docstrings
+- Manual batch test
