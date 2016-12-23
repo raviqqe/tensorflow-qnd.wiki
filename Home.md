@@ -6,3 +6,4 @@ Welcome to the tensorflow-qnd wiki!
 - Manual batch test
 - ModelFnOps test
 - PyPI badge
+- TEST_ARGS can be composable.
