@@ -4,3 +4,5 @@ Welcome to the tensorflow-qnd wiki!
 
 - Give more examples.
 - Manual batch test
+- ModelFnOps test
+- Write usage
