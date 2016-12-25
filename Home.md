@@ -4,3 +4,4 @@ Welcome to the tensorflow-qnd wiki!
 
 - Manual batch test
 - Manual filename queue test
+- Fix default batch queue size
