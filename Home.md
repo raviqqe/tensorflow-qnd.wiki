@@ -4,4 +4,3 @@ Welcome to the tensorflow-qnd wiki!
 
 - Manual filename queue test
 - Standalone mode support (local?)
-- Use accumulative metrics (?) in examples
