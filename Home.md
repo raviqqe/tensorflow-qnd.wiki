@@ -6,3 +6,4 @@ Welcome to the tensorflow-qnd wiki!
 - Manual filename queue test
 - Fix default batch queue size
 - Standalone mode support (local?)
+- Use accumulative metrics (?) in examples
