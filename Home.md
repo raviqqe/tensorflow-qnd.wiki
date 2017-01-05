@@ -1,1 +1,1 @@
-Now unused.
+Check this. https://github.com/raviqqe/tensorflow-qnd/blob/develop/qnd/inputs.py#L112-L113
